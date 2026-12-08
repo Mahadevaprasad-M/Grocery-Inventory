@@ -1,0 +1,1547 @@
+{
+    "meta": {
+        "seedVersion": 1,
+        "createdAt": "2026-12-08T09:00:00.000Z",
+        "note": "StockLedger grocery edition - demo data for Community Project presentation (12 Dec 2026)"
+    },
+    "settings": {
+        "shopName": "Sri Lakshmi General Stores",
+        "address": "Main Road, Chamarajanagara - 571313",
+        "phone": "+91 98765 43210",
+        "currency": "INR",
+        "lowStockBuffer": 0,
+        "expiryAlertDays": 7
+    },
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "password": "admin123",
+            "name": "Shop Owner",
+            "role": "admin"
+        },
+        {
+            "id": 2,
+            "username": "staff",
+            "password": "staff123",
+            "name": "Billing Staff",
+            "role": "staff"
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "Grains & Rice"
+        },
+        {
+            "id": 2,
+            "name": "Pulses & Dals"
+        },
+        {
+            "id": 3,
+            "name": "Cooking Oil"
+        },
+        {
+            "id": 4,
+            "name": "Spices"
+        },
+        {
+            "id": 5,
+            "name": "Dairy"
+        },
+        {
+            "id": 6,
+            "name": "Bakery"
+        },
+        {
+            "id": 7,
+            "name": "Snacks & Biscuits"
+        },
+        {
+            "id": 8,
+            "name": "Beverages"
+        },
+        {
+            "id": 9,
+            "name": "Household"
+        },
+        {
+            "id": 10,
+            "name": "Personal Care"
+        }
+    ],
+    "suppliers": [
+        {
+            "id": 1,
+            "name": "Chamarajanagar Wholesale Traders",
+            "phone": "+91 94480 11223"
+        },
+        {
+            "id": 2,
+            "name": "Karnataka Dairy Co-op",
+            "phone": "+91 94480 44556"
+        },
+        {
+            "id": 3,
+            "name": "Sri Ganesh Distributors",
+            "phone": "+91 94480 77889"
+        },
+        {
+            "id": 4,
+            "name": "Mysuru Snacks Agency",
+            "phone": "+91 94480 99001"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Sona Masoori Rice 5kg",
+            "sku": "GR-101",
+            "categoryId": 1,
+            "unit": "packet",
+            "costPrice": 380,
+            "price": 440,
+            "qty": 16,
+            "minQty": 5,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 2,
+            "name": "Basmati Rice 1kg",
+            "sku": "GR-102",
+            "categoryId": 1,
+            "unit": "kg",
+            "costPrice": 95,
+            "price": 120,
+            "qty": 40,
+            "minQty": 10,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 3,
+            "name": "Toor Dal 1kg",
+            "sku": "PL-201",
+            "categoryId": 2,
+            "unit": "kg",
+            "costPrice": 130,
+            "price": 160,
+            "qty": 30,
+            "minQty": 10,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 4,
+            "name": "Moong Dal 1kg",
+            "sku": "PL-202",
+            "categoryId": 2,
+            "unit": "kg",
+            "costPrice": 110,
+            "price": 135,
+            "qty": 18,
+            "minQty": 8,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 5,
+            "name": "Chana Dal 1kg",
+            "sku": "PL-203",
+            "categoryId": 2,
+            "unit": "kg",
+            "costPrice": 85,
+            "price": 105,
+            "qty": 6,
+            "minQty": 10,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 6,
+            "name": "Sunflower Oil 1L",
+            "sku": "OL-301",
+            "categoryId": 3,
+            "unit": "L",
+            "costPrice": 125,
+            "price": 145,
+            "qty": 36,
+            "minQty": 12,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 7,
+            "name": "Groundnut Oil 1L",
+            "sku": "OL-302",
+            "categoryId": 3,
+            "unit": "L",
+            "costPrice": 180,
+            "price": 210,
+            "qty": 9,
+            "minQty": 10,
+            "expiry": null,
+            "supplierId": 1,
+            "active": true
+        },
+        {
+            "id": 8,
+            "name": "Turmeric Powder 100g",
+            "sku": "SP-401",
+            "categoryId": 4,
+            "unit": "packet",
+            "costPrice": 22,
+            "price": 30,
+            "qty": 50,
+            "minQty": 15,
+            "expiry": "2027-06-30",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 9,
+            "name": "Red Chilli Powder 100g",
+            "sku": "SP-402",
+            "categoryId": 4,
+            "unit": "packet",
+            "costPrice": 35,
+            "price": 45,
+            "qty": 4,
+            "minQty": 12,
+            "expiry": "2027-05-31",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 10,
+            "name": "Coriander Powder 100g",
+            "sku": "SP-403",
+            "categoryId": 4,
+            "unit": "packet",
+            "costPrice": 20,
+            "price": 28,
+            "qty": 25,
+            "minQty": 10,
+            "expiry": "2027-06-30",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 11,
+            "name": "Nandini Toned Milk 500ml",
+            "sku": "DY-501",
+            "categoryId": 5,
+            "unit": "packet",
+            "costPrice": 22,
+            "price": 25,
+            "qty": 30,
+            "minQty": 20,
+            "expiry": "2026-12-10",
+            "supplierId": 2,
+            "active": true
+        },
+        {
+            "id": 12,
+            "name": "Curd 400g",
+            "sku": "DY-502",
+            "categoryId": 5,
+            "unit": "packet",
+            "costPrice": 22,
+            "price": 28,
+            "qty": 12,
+            "minQty": 8,
+            "expiry": "2026-12-13",
+            "supplierId": 2,
+            "active": true
+        },
+        {
+            "id": 13,
+            "name": "Paneer 200g",
+            "sku": "DY-503",
+            "categoryId": 5,
+            "unit": "packet",
+            "costPrice": 70,
+            "price": 90,
+            "qty": 5,
+            "minQty": 6,
+            "expiry": "2026-12-11",
+            "supplierId": 2,
+            "active": true
+        },
+        {
+            "id": 14,
+            "name": "Milk Bread 400g",
+            "sku": "BK-601",
+            "categoryId": 6,
+            "unit": "packet",
+            "costPrice": 28,
+            "price": 35,
+            "qty": 8,
+            "minQty": 10,
+            "expiry": "2026-12-10",
+            "supplierId": 4,
+            "active": true
+        },
+        {
+            "id": 15,
+            "name": "Rusk Toast 250g",
+            "sku": "BK-602",
+            "categoryId": 6,
+            "unit": "packet",
+            "costPrice": 30,
+            "price": 40,
+            "qty": 15,
+            "minQty": 6,
+            "expiry": "2027-03-31",
+            "supplierId": 4,
+            "active": true
+        },
+        {
+            "id": 16,
+            "name": "Parle-G Biscuits 250g",
+            "sku": "SN-701",
+            "categoryId": 7,
+            "unit": "packet",
+            "costPrice": 22,
+            "price": 28,
+            "qty": 60,
+            "minQty": 20,
+            "expiry": "2027-04-30",
+            "supplierId": 4,
+            "active": true
+        },
+        {
+            "id": 17,
+            "name": "Good Day Biscuits 250g",
+            "sku": "SN-702",
+            "categoryId": 7,
+            "unit": "packet",
+            "costPrice": 25,
+            "price": 32,
+            "qty": 45,
+            "minQty": 15,
+            "expiry": "2027-05-31",
+            "supplierId": 4,
+            "active": true
+        },
+        {
+            "id": 18,
+            "name": "Potato Chips 90g",
+            "sku": "SN-703",
+            "categoryId": 7,
+            "unit": "packet",
+            "costPrice": 18,
+            "price": 25,
+            "qty": 3,
+            "minQty": 12,
+            "expiry": "2027-01-15",
+            "supplierId": 4,
+            "active": true
+        },
+        {
+            "id": 19,
+            "name": "Tata Tea 500g",
+            "sku": "BV-801",
+            "categoryId": 8,
+            "unit": "packet",
+            "costPrice": 210,
+            "price": 250,
+            "qty": 14,
+            "minQty": 6,
+            "expiry": "2027-08-31",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 20,
+            "name": "Bru Coffee 100g",
+            "sku": "BV-802",
+            "categoryId": 8,
+            "unit": "packet",
+            "costPrice": 130,
+            "price": 160,
+            "qty": 10,
+            "minQty": 5,
+            "expiry": "2027-09-30",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 21,
+            "name": "Surf Excel 1kg",
+            "sku": "HH-901",
+            "categoryId": 9,
+            "unit": "packet",
+            "costPrice": 95,
+            "price": 115,
+            "qty": 16,
+            "minQty": 6,
+            "expiry": "2027-12-31",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 22,
+            "name": "Vim Bar 200g",
+            "sku": "HH-902",
+            "categoryId": 9,
+            "unit": "packet",
+            "costPrice": 18,
+            "price": 25,
+            "qty": 2,
+            "minQty": 10,
+            "expiry": "2027-10-31",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 23,
+            "name": "Bath Soap 125g",
+            "sku": "PC-1001",
+            "categoryId": 10,
+            "unit": "pcs",
+            "costPrice": 32,
+            "price": 42,
+            "qty": 0,
+            "minQty": 12,
+            "expiry": null,
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 24,
+            "name": "Toothpaste 100g",
+            "sku": "PC-1002",
+            "categoryId": 10,
+            "unit": "pcs",
+            "costPrice": 55,
+            "price": 70,
+            "qty": 20,
+            "minQty": 8,
+            "expiry": "2027-11-30",
+            "supplierId": 3,
+            "active": true
+        },
+        {
+            "id": 25,
+            "name": "Coconut Oil 200ml",
+            "sku": "PC-1003",
+            "categoryId": 10,
+            "unit": "bottle",
+            "costPrice": 60,
+            "price": 78,
+            "qty": 22,
+            "minQty": 8,
+            "expiry": "2027-07-31",
+            "supplierId": 3,
+            "active": true
+        }
+    ],
+    "purchases": [
+        {
+            "id": 1,
+            "date": "2026-12-01T09:30:00.000Z",
+            "supplierId": 1,
+            "items": [
+                {
+                    "productId": 1,
+                    "qty": 10,
+                    "cost": 380
+                },
+                {
+                    "productId": 3,
+                    "qty": 20,
+                    "cost": 130
+                }
+            ],
+            "total": 6400
+        },
+        {
+            "id": 2,
+            "date": "2026-12-04T08:00:00.000Z",
+            "supplierId": 2,
+            "items": [
+                {
+                    "productId": 11,
+                    "qty": 40,
+                    "cost": 22
+                },
+                {
+                    "productId": 12,
+                    "qty": 20,
+                    "cost": 22
+                },
+                {
+                    "productId": 13,
+                    "qty": 10,
+                    "cost": 70
+                }
+            ],
+            "total": 2020
+        },
+        {
+            "id": 3,
+            "date": "2026-12-06T11:15:00.000Z",
+            "supplierId": 4,
+            "items": [
+                {
+                    "productId": 16,
+                    "qty": 50,
+                    "cost": 22
+                },
+                {
+                    "productId": 17,
+                    "qty": 40,
+                    "cost": 25
+                },
+                {
+                    "productId": 18,
+                    "qty": 24,
+                    "cost": 18
+                }
+            ],
+            "total": 2532
+        },
+        {
+            "id": 4,
+            "date": "2026-12-07T10:00:00.000Z",
+            "supplierId": 1,
+            "items": [
+                {
+                    "productId": 6,
+                    "qty": 24,
+                    "cost": 125
+                },
+                {
+                    "productId": 7,
+                    "qty": 12,
+                    "cost": 180
+                }
+            ],
+            "total": 5160
+        }
+    ],
+    "sales": [
+        {
+            "id": 1,
+            "invoiceNo": "INV-1001",
+            "date": "2026-12-01T10:15:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 1,
+                    "price": 440,
+                    "cost": 380
+                },
+                {
+                    "productId": 3,
+                    "name": "Toor Dal 1kg",
+                    "qty": 1,
+                    "price": 160,
+                    "cost": 130
+                }
+            ],
+            "subtotal": 600,
+            "discount": 0,
+            "total": 600,
+            "profit": 90,
+            "userId": 2
+        },
+        {
+            "id": 2,
+            "invoiceNo": "INV-1002",
+            "date": "2026-12-01T17:40:00.000Z",
+            "customer": "Ramesh",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                },
+                {
+                    "productId": 14,
+                    "name": "Milk Bread 400g",
+                    "qty": 1,
+                    "price": 35,
+                    "cost": 28
+                }
+            ],
+            "subtotal": 85,
+            "discount": 0,
+            "total": 85,
+            "profit": 13,
+            "userId": 2
+        },
+        {
+            "id": 3,
+            "invoiceNo": "INV-1003",
+            "date": "2026-12-01T19:05:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 6,
+                    "name": "Sunflower Oil 1L",
+                    "qty": 1,
+                    "price": 145,
+                    "cost": 125
+                },
+                {
+                    "productId": 8,
+                    "name": "Turmeric Powder 100g",
+                    "qty": 1,
+                    "price": 30,
+                    "cost": 22
+                },
+                {
+                    "productId": 16,
+                    "name": "Parle-G Biscuits 250g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 203,
+            "discount": 0,
+            "total": 203,
+            "profit": 34,
+            "userId": 1
+        },
+        {
+            "id": 4,
+            "invoiceNo": "INV-1004",
+            "date": "2026-12-02T11:20:00.000Z",
+            "customer": "Lakshmi",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 2,
+                    "name": "Basmati Rice 1kg",
+                    "qty": 1,
+                    "price": 120,
+                    "cost": 95
+                },
+                {
+                    "productId": 4,
+                    "name": "Moong Dal 1kg",
+                    "qty": 1,
+                    "price": 135,
+                    "cost": 110
+                }
+            ],
+            "subtotal": 255,
+            "discount": 0,
+            "total": 255,
+            "profit": 50,
+            "userId": 1
+        },
+        {
+            "id": 5,
+            "invoiceNo": "INV-1005",
+            "date": "2026-12-02T18:30:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 16,
+                    "name": "Parle-G Biscuits 250g",
+                    "qty": 3,
+                    "price": 28,
+                    "cost": 22
+                },
+                {
+                    "productId": 18,
+                    "name": "Potato Chips 90g",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 18
+                }
+            ],
+            "subtotal": 134,
+            "discount": 0,
+            "total": 134,
+            "profit": 32,
+            "userId": 2
+        },
+        {
+            "id": 6,
+            "invoiceNo": "INV-1006",
+            "date": "2026-12-03T10:10:00.000Z",
+            "customer": "Suresh",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 19,
+                    "name": "Tata Tea 500g",
+                    "qty": 1,
+                    "price": 250,
+                    "cost": 210
+                },
+                {
+                    "productId": 20,
+                    "name": "Bru Coffee 100g",
+                    "qty": 1,
+                    "price": 160,
+                    "cost": 130
+                }
+            ],
+            "subtotal": 410,
+            "discount": 0,
+            "total": 410,
+            "profit": 70,
+            "userId": 1
+        },
+        {
+            "id": 7,
+            "invoiceNo": "INV-1007",
+            "date": "2026-12-03T12:45:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 12,
+                    "name": "Curd 400g",
+                    "qty": 2,
+                    "price": 28,
+                    "cost": 22
+                },
+                {
+                    "productId": 13,
+                    "name": "Paneer 200g",
+                    "qty": 1,
+                    "price": 90,
+                    "cost": 70
+                }
+            ],
+            "subtotal": 146,
+            "discount": 0,
+            "total": 146,
+            "profit": 32,
+            "userId": 2
+        },
+        {
+            "id": 8,
+            "invoiceNo": "INV-1008",
+            "date": "2026-12-03T19:15:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 21,
+                    "name": "Surf Excel 1kg",
+                    "qty": 1,
+                    "price": 115,
+                    "cost": 95
+                },
+                {
+                    "productId": 22,
+                    "name": "Vim Bar 200g",
+                    "qty": 1,
+                    "price": 25,
+                    "cost": 18
+                }
+            ],
+            "subtotal": 140,
+            "discount": 0,
+            "total": 140,
+            "profit": 27,
+            "userId": 2
+        },
+        {
+            "id": 9,
+            "invoiceNo": "INV-1009",
+            "date": "2026-12-04T09:50:00.000Z",
+            "customer": "Anita",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 1,
+                    "price": 440,
+                    "cost": 380
+                },
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                },
+                {
+                    "productId": 14,
+                    "name": "Milk Bread 400g",
+                    "qty": 1,
+                    "price": 35,
+                    "cost": 28
+                }
+            ],
+            "subtotal": 525,
+            "discount": 0,
+            "total": 525,
+            "profit": 73,
+            "userId": 1
+        },
+        {
+            "id": 10,
+            "invoiceNo": "INV-1010",
+            "date": "2026-12-04T18:05:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 17,
+                    "name": "Good Day Biscuits 250g",
+                    "qty": 2,
+                    "price": 32,
+                    "cost": 25
+                },
+                {
+                    "productId": 15,
+                    "name": "Rusk Toast 250g",
+                    "qty": 1,
+                    "price": 40,
+                    "cost": 30
+                }
+            ],
+            "subtotal": 104,
+            "discount": 0,
+            "total": 104,
+            "profit": 24,
+            "userId": 2
+        },
+        {
+            "id": 11,
+            "invoiceNo": "INV-1011",
+            "date": "2026-12-05T10:35:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 5,
+                    "name": "Chana Dal 1kg",
+                    "qty": 1,
+                    "price": 105,
+                    "cost": 85
+                },
+                {
+                    "productId": 10,
+                    "name": "Coriander Powder 100g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 20
+                },
+                {
+                    "productId": 8,
+                    "name": "Turmeric Powder 100g",
+                    "qty": 1,
+                    "price": 30,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 163,
+            "discount": 0,
+            "total": 163,
+            "profit": 36,
+            "userId": 1
+        },
+        {
+            "id": 12,
+            "invoiceNo": "INV-1012",
+            "date": "2026-12-05T13:25:00.000Z",
+            "customer": "Mahesh",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 24,
+                    "name": "Toothpaste 100g",
+                    "qty": 1,
+                    "price": 70,
+                    "cost": 55
+                },
+                {
+                    "productId": 25,
+                    "name": "Coconut Oil 200ml",
+                    "qty": 1,
+                    "price": 78,
+                    "cost": 60
+                }
+            ],
+            "subtotal": 148,
+            "discount": 0,
+            "total": 148,
+            "profit": 33,
+            "userId": 2
+        },
+        {
+            "id": 13,
+            "invoiceNo": "INV-1013",
+            "date": "2026-12-05T19:40:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 7,
+                    "name": "Groundnut Oil 1L",
+                    "qty": 1,
+                    "price": 210,
+                    "cost": 180
+                },
+                {
+                    "productId": 4,
+                    "name": "Moong Dal 1kg",
+                    "qty": 1,
+                    "price": 135,
+                    "cost": 110
+                }
+            ],
+            "subtotal": 345,
+            "discount": 0,
+            "total": 345,
+            "profit": 55,
+            "userId": 1
+        },
+        {
+            "id": 14,
+            "invoiceNo": "INV-1014",
+            "date": "2026-12-06T08:45:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                },
+                {
+                    "productId": 14,
+                    "name": "Milk Bread 400g",
+                    "qty": 2,
+                    "price": 35,
+                    "cost": 28
+                },
+                {
+                    "productId": 12,
+                    "name": "Curd 400g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 148,
+            "discount": 0,
+            "total": 148,
+            "profit": 26,
+            "userId": 2
+        },
+        {
+            "id": 15,
+            "invoiceNo": "INV-1015",
+            "date": "2026-12-06T11:55:00.000Z",
+            "customer": "Deepa",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 2,
+                    "name": "Basmati Rice 1kg",
+                    "qty": 1,
+                    "price": 120,
+                    "cost": 95
+                },
+                {
+                    "productId": 6,
+                    "name": "Sunflower Oil 1L",
+                    "qty": 1,
+                    "price": 145,
+                    "cost": 125
+                },
+                {
+                    "productId": 9,
+                    "name": "Red Chilli Powder 100g",
+                    "qty": 1,
+                    "price": 45,
+                    "cost": 35
+                }
+            ],
+            "subtotal": 310,
+            "discount": 0,
+            "total": 310,
+            "profit": 55,
+            "userId": 1
+        },
+        {
+            "id": 16,
+            "invoiceNo": "INV-1016",
+            "date": "2026-12-06T18:20:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 16,
+                    "name": "Parle-G Biscuits 250g",
+                    "qty": 4,
+                    "price": 28,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 112,
+            "discount": 0,
+            "total": 112,
+            "profit": 24,
+            "userId": 2
+        },
+        {
+            "id": 17,
+            "invoiceNo": "INV-1017",
+            "date": "2026-12-07T09:15:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 1,
+                    "price": 440,
+                    "cost": 380
+                },
+                {
+                    "productId": 3,
+                    "name": "Toor Dal 1kg",
+                    "qty": 1,
+                    "price": 160,
+                    "cost": 130
+                },
+                {
+                    "productId": 8,
+                    "name": "Turmeric Powder 100g",
+                    "qty": 1,
+                    "price": 30,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 630,
+            "discount": 0,
+            "total": 630,
+            "profit": 98,
+            "userId": 1
+        },
+        {
+            "id": 18,
+            "invoiceNo": "INV-1018",
+            "date": "2026-12-07T14:30:00.000Z",
+            "customer": "Naveen",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 19,
+                    "name": "Tata Tea 500g",
+                    "qty": 1,
+                    "price": 250,
+                    "cost": 210
+                },
+                {
+                    "productId": 17,
+                    "name": "Good Day Biscuits 250g",
+                    "qty": 2,
+                    "price": 32,
+                    "cost": 25
+                }
+            ],
+            "subtotal": 314,
+            "discount": 0,
+            "total": 314,
+            "profit": 54,
+            "userId": 2
+        },
+        {
+            "id": 19,
+            "invoiceNo": "INV-1019",
+            "date": "2026-12-07T19:50:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 12,
+                    "name": "Curd 400g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 22
+                },
+                {
+                    "productId": 15,
+                    "name": "Rusk Toast 250g",
+                    "qty": 1,
+                    "price": 40,
+                    "cost": 30
+                }
+            ],
+            "subtotal": 68,
+            "discount": 0,
+            "total": 68,
+            "profit": 16,
+            "userId": 2
+        },
+        {
+            "id": 20,
+            "invoiceNo": "INV-1020",
+            "date": "2026-12-08T08:35:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 2,
+                    "name": "Basmati Rice 1kg",
+                    "qty": 2,
+                    "price": 120,
+                    "cost": 95
+                },
+                {
+                    "productId": 4,
+                    "name": "Moong Dal 1kg",
+                    "qty": 1,
+                    "price": 135,
+                    "cost": 110
+                },
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 425,
+            "discount": 0,
+            "total": 425,
+            "profit": 81,
+            "userId": 1
+        },
+        {
+            "id": 21,
+            "invoiceNo": "INV-1021",
+            "date": "2026-12-08T12:10:00.000Z",
+            "customer": "Shwetha",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 6,
+                    "name": "Sunflower Oil 1L",
+                    "qty": 1,
+                    "price": 145,
+                    "cost": 125
+                },
+                {
+                    "productId": 16,
+                    "name": "Parle-G Biscuits 250g",
+                    "qty": 2,
+                    "price": 28,
+                    "cost": 22
+                },
+                {
+                    "productId": 18,
+                    "name": "Potato Chips 90g",
+                    "qty": 1,
+                    "price": 25,
+                    "cost": 18
+                }
+            ],
+            "subtotal": 226,
+            "discount": 0,
+            "total": 226,
+            "profit": 39,
+            "userId": 2
+        },
+        {
+            "id": 22,
+            "invoiceNo": "INV-1022",
+            "date": "2026-12-08T18:55:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 21,
+                    "name": "Surf Excel 1kg",
+                    "qty": 1,
+                    "price": 115,
+                    "cost": 95
+                },
+                {
+                    "productId": 25,
+                    "name": "Coconut Oil 200ml",
+                    "qty": 1,
+                    "price": 78,
+                    "cost": 60
+                }
+            ],
+            "subtotal": 193,
+            "discount": 0,
+            "total": 193,
+            "profit": 38,
+            "userId": 2
+        },
+        {
+            "id": 23,
+            "invoiceNo": "INV-1023",
+            "date": "2026-12-09T10:05:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 1,
+                    "price": 440,
+                    "cost": 380
+                },
+                {
+                    "productId": 5,
+                    "name": "Chana Dal 1kg",
+                    "qty": 1,
+                    "price": 105,
+                    "cost": 85
+                }
+            ],
+            "subtotal": 545,
+            "discount": 0,
+            "total": 545,
+            "profit": 80,
+            "userId": 1
+        },
+        {
+            "id": 24,
+            "invoiceNo": "INV-1024",
+            "date": "2026-12-09T17:25:00.000Z",
+            "customer": "Kiran",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                },
+                {
+                    "productId": 14,
+                    "name": "Milk Bread 400g",
+                    "qty": 1,
+                    "price": 35,
+                    "cost": 28
+                },
+                {
+                    "productId": 20,
+                    "name": "Bru Coffee 100g",
+                    "qty": 1,
+                    "price": 160,
+                    "cost": 130
+                }
+            ],
+            "subtotal": 245,
+            "discount": 0,
+            "total": 245,
+            "profit": 43,
+            "userId": 2
+        },
+        {
+            "id": 25,
+            "invoiceNo": "INV-1025",
+            "date": "2026-12-10T09:40:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 7,
+                    "name": "Groundnut Oil 1L",
+                    "qty": 1,
+                    "price": 210,
+                    "cost": 180
+                },
+                {
+                    "productId": 15,
+                    "name": "Rusk Toast 250g",
+                    "qty": 1,
+                    "price": 40,
+                    "cost": 30
+                }
+            ],
+            "subtotal": 250,
+            "discount": 0,
+            "total": 250,
+            "profit": 40,
+            "userId": 2
+        },
+        {
+            "id": 26,
+            "invoiceNo": "INV-1026",
+            "date": "2026-12-10T13:50:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 17,
+                    "name": "Good Day Biscuits 250g",
+                    "qty": 3,
+                    "price": 32,
+                    "cost": 25
+                },
+                {
+                    "productId": 12,
+                    "name": "Curd 400g",
+                    "qty": 2,
+                    "price": 28,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 152,
+            "discount": 0,
+            "total": 152,
+            "profit": 33,
+            "userId": 1
+        },
+        {
+            "id": 27,
+            "invoiceNo": "INV-1027",
+            "date": "2026-12-10T19:10:00.000Z",
+            "customer": "Vinod",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 3,
+                    "name": "Toor Dal 1kg",
+                    "qty": 1,
+                    "price": 160,
+                    "cost": 130
+                },
+                {
+                    "productId": 9,
+                    "name": "Red Chilli Powder 100g",
+                    "qty": 1,
+                    "price": 45,
+                    "cost": 35
+                },
+                {
+                    "productId": 10,
+                    "name": "Coriander Powder 100g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 20
+                }
+            ],
+            "subtotal": 233,
+            "discount": 0,
+            "total": 233,
+            "profit": 48,
+            "userId": 2
+        },
+        {
+            "id": 28,
+            "invoiceNo": "INV-1028",
+            "date": "2026-12-11T08:30:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 1,
+                    "price": 440,
+                    "cost": 380
+                },
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                },
+                {
+                    "productId": 13,
+                    "name": "Paneer 200g",
+                    "qty": 1,
+                    "price": 90,
+                    "cost": 70
+                }
+            ],
+            "subtotal": 580,
+            "discount": 0,
+            "total": 580,
+            "profit": 86,
+            "userId": 1
+        },
+        {
+            "id": 29,
+            "invoiceNo": "INV-1029",
+            "date": "2026-12-11T16:15:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 19,
+                    "name": "Tata Tea 500g",
+                    "qty": 1,
+                    "price": 250,
+                    "cost": 210
+                },
+                {
+                    "productId": 16,
+                    "name": "Parle-G Biscuits 250g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 22
+                },
+                {
+                    "productId": 24,
+                    "name": "Toothpaste 100g",
+                    "qty": 1,
+                    "price": 70,
+                    "cost": 55
+                }
+            ],
+            "subtotal": 348,
+            "discount": 0,
+            "total": 348,
+            "profit": 61,
+            "userId": 2
+        },
+        {
+            "id": 30,
+            "invoiceNo": "INV-1030",
+            "date": "2026-12-12T09:00:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 14,
+                    "name": "Milk Bread 400g",
+                    "qty": 2,
+                    "price": 35,
+                    "cost": 28
+                },
+                {
+                    "productId": 11,
+                    "name": "Nandini Toned Milk 500ml",
+                    "qty": 2,
+                    "price": 25,
+                    "cost": 22
+                },
+                {
+                    "productId": 12,
+                    "name": "Curd 400g",
+                    "qty": 1,
+                    "price": 28,
+                    "cost": 22
+                }
+            ],
+            "subtotal": 148,
+            "discount": 0,
+            "total": 148,
+            "profit": 26,
+            "userId": 2
+        },
+        {
+            "id": 31,
+            "invoiceNo": "INV-1031",
+            "date": "2026-12-12T10:30:00.000Z",
+            "customer": "Ramesh",
+            "paymentMode": "UPI",
+            "items": [
+                {
+                    "productId": 2,
+                    "name": "Basmati Rice 1kg",
+                    "qty": 1,
+                    "price": 120,
+                    "cost": 95
+                },
+                {
+                    "productId": 6,
+                    "name": "Sunflower Oil 1L",
+                    "qty": 1,
+                    "price": 145,
+                    "cost": 125
+                }
+            ],
+            "subtotal": 265,
+            "discount": 0,
+            "total": 265,
+            "profit": 45,
+            "userId": 1
+        },
+        {
+            "id": 32,
+            "invoiceNo": "INV-1032",
+            "date": "2026-12-12T11:45:00.000Z",
+            "customer": "Walk-in",
+            "paymentMode": "Cash",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 1,
+                    "price": 440,
+                    "cost": 380
+                },
+                {
+                    "productId": 22,
+                    "name": "Vim Bar 200g",
+                    "qty": 1,
+                    "price": 25,
+                    "cost": 18
+                },
+                {
+                    "productId": 18,
+                    "name": "Potato Chips 90g",
+                    "qty": 1,
+                    "price": 25,
+                    "cost": 18
+                }
+            ],
+            "subtotal": 490,
+            "discount": 0,
+            "total": 490,
+            "profit": 74,
+            "userId": 2
+        },
+        {
+            "id": 33,
+            "invoiceNo": "INV-1033",
+            "date": "2026-12-08T11:37:51.419Z",
+            "customer": "prasad",
+            "paymentMode": "Card",
+            "items": [
+                {
+                    "productId": 1,
+                    "name": "Sona Masoori Rice 5kg",
+                    "qty": 8,
+                    "price": 440,
+                    "cost": 380
+                }
+            ],
+            "subtotal": 3520,
+            "discount": 1500,
+            "total": 2020,
+            "profit": -1020,
+            "userId": 1
+        }
+    ],
+    "counters": {
+        "invoice": 1034,
+        "product": 26,
+        "sale": 34,
+        "purchase": 5
+    }
+}

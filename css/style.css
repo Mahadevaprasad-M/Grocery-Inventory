@@ -1,0 +1,947 @@
+/* ============================================================
+   StockLedger — Monochrome Premium Theme (Black & White)
+   ============================================================ */
+
+/* ---------- 1. Design tokens ---------- */
+:root {
+    color-scheme: dark;
+
+    /* Backgrounds */
+    --bg: #09090b;
+    --surf: #18181b;
+    --surf-2: #27272a;
+
+    /* Text */
+    --ink: #fafafa;
+    --ink-2: #d4d4d8;
+    --mute: #a1a1aa;
+
+    /* Lines & Borders */
+    --line: #27272a;
+    --line-2: #3f3f46;
+
+    /* Brand (White/Gray gradient) */
+    --brand: #ffffff;
+    --brand-ink: #000000;
+    --brand-soft: #27272a;
+
+    /* Status colors (Monochrome) */
+    --ok: #e4e4e7;
+    --ok-bg: #27272a;
+    --warn: #a1a1aa;
+    --warn-bg: transparent;
+    --bad: #000000;
+    --bad-bg: #ffffff;
+    /* Inverted for danger */
+    --exp: #d4d4d8;
+    --exp-bg: #18181b;
+
+    --radius: 8px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .5);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, .7);
+    --shadow-lg: 0 24px 48px rgba(0, 0, 0, .8), 0 0 0 1px var(--line);
+
+    --font-sans: "Figtree", system-ui, -apple-system, sans-serif;
+    --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+/* Force dark mode only for this theme */
+@media (prefers-color-scheme: light) {
+    :root {
+        /* We keep the dark theme even on light mode systems for the aesthetic */
+        --bg: #09090b;
+        --surf: #18181b;
+    }
+}
+
+/* ---------- 2. Reset & base ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.2;
+    letter-spacing: -.02em;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.muted {
+    color: var(--mute);
+}
+
+.right {
+    text-align: right;
+}
+
+.mono {
+    font-family: var(--font-mono);
+}
+
+/* ---------- 3. Buttons ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all .2s ease;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-primary {
+    background: linear-gradient(180deg, #ffffff 0%, #d4d4d8 100%);
+    color: var(--brand-ink);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: #ffffff;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+}
+
+.btn-ghost {
+    background: transparent;
+    border-color: var(--line-2);
+    color: var(--ink);
+}
+
+.btn-ghost:hover:not(:disabled) {
+    background: var(--surf-2);
+    border-color: var(--mute);
+}
+
+.btn-danger {
+    background: var(--bad-bg);
+    color: var(--bad);
+    border-color: transparent;
+}
+
+.btn-danger:hover:not(:disabled) {
+    background: #e4e4e7;
+    color: #000;
+}
+
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+.btn-block {
+    display: flex;
+    width: 100%;
+}
+
+/* ---------- 4. Form fields ---------- */
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="search"],
+select,
+textarea {
+    width: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    font-size: 14px;
+    transition: all .2s;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--brand);
+    box-shadow: 0 0 0 1px var(--brand), inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input::placeholder {
+    color: var(--line-2);
+}
+
+select {
+    appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, var(--mute) 50%), linear-gradient(135deg, var(--mute) 50%, transparent 50%);
+    background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%;
+    background-size: 5px 5px, 5px 5px;
+    background-repeat: no-repeat;
+    padding-right: 36px;
+}
+
+.error-msg {
+    color: var(--bad);
+    font-size: 13px;
+    min-height: 20px;
+    margin: 0 0 12px;
+    font-weight: 500;
+}
+
+/* ---------- 5. Login Screen (Centered Card) ---------- */
+.login-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: radial-gradient(circle at 50% 0%, #27272a 0%, #09090b 60%);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--surf);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.login-logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    background: linear-gradient(180deg, #fff, #a1a1aa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+}
+
+.login-header h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.login-header .muted {
+    margin: 0;
+    font-size: 14px;
+}
+
+.hint-box {
+    margin-top: 28px;
+    padding: 16px;
+    background: var(--bg);
+    border: 1px dashed var(--line-2);
+    border-radius: var(--radius);
+    font-size: 13px;
+    color: var(--mute);
+}
+
+.hint-box b {
+    display: block;
+    color: var(--ink);
+    margin-bottom: 8px;
+}
+
+.hint-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.hint-row code {
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 12px;
+}
+
+/* ---------- 6. App Shell & Navigation ---------- */
+.app-shell {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+}
+
+.app-nav {
+    background: var(--surf);
+    border-right: 1px solid var(--line);
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+.app-nav .brand {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink);
+    padding: 0 12px 24px;
+    letter-spacing: -0.5px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-radius: var(--radius);
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--mute);
+    transition: all .2s;
+}
+
+.nav-item:hover {
+    background: var(--surf-2);
+    color: var(--ink);
+}
+
+.nav-item.active {
+    background: var(--brand);
+    color: var(--brand-ink);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.15);
+}
+
+.nav-item.active .nav-badge {
+    background: #000;
+    color: #fff;
+}
+
+.nav-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: 99px;
+    background: var(--surf-2);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.nav-user {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-user .who {
+    padding: 0 4px;
+    font-size: 12px;
+    color: var(--mute);
+}
+
+.nav-user .who b {
+    color: var(--ink);
+    font-size: 14px;
+    display: block;
+}
+
+.logout-btn {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius);
+    padding: 8px;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.logout-btn:hover {
+    background: var(--surf-2);
+}
+
+/* ---------- 7. Main Layout & Cards ---------- */
+.app-main {
+    padding: 32px 40px 60px;
+    min-width: 0;
+}
+
+.page-title {
+    margin: 0 0 6px;
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(180deg, #fff, #a1a1aa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.page-subtitle {
+    margin: 0 0 28px;
+    color: var(--mute);
+    font-size: 15px;
+}
+
+.card {
+    background: var(--surf);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.card h3 {
+    margin: 0 0 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 24px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: var(--surf);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+}
+
+.stat-value {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 4px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.5px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 13px;
+    color: var(--mute);
+    font-weight: 500;
+}
+
+.stat-value.bad {
+    color: var(--bad);
+}
+
+.stat-value.ok {
+    color: var(--ok);
+}
+
+.stat-value.warn {
+    color: var(--warn);
+}
+
+/* ---------- 8. Tables ---------- */
+.table-wrap {
+    overflow-x: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--surf);
+}
+
+.table-wrap table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14px;
+}
+
+.table-wrap th,
+.table-wrap td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.table-wrap th {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: var(--mute);
+    background: var(--bg);
+}
+
+.table-wrap tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.table-wrap tbody tr:hover {
+    background: var(--surf-2);
+}
+
+.table-wrap th.right,
+.table-wrap td.right {
+    text-align: right;
+}
+
+.table-wrap td.num {
+    font-variant-numeric: tabular-nums;
+    font-family: var(--font-mono);
+}
+
+/* ---------- 9. Status Pills ---------- */
+.pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.pill.ok {
+    background: transparent;
+    color: var(--mute);
+    border: 1px solid var(--line-2);
+}
+
+.pill.low {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink);
+}
+
+.pill.out {
+    background: var(--ink);
+    color: var(--bg);
+}
+
+.pill.exp {
+    background: transparent;
+    color: var(--mute);
+    border: 1px dashed var(--mute);
+}
+
+/* ---------- 10. Chart ---------- */
+.chart {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    height: 220px;
+    padding-top: 10px;
+}
+
+.chart-bar {
+    display: grid;
+    grid-template-rows: 20px 1fr 24px;
+    flex: 1;
+    justify-items: center;
+}
+
+.chart-value {
+    grid-row: 1;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--mute);
+    font-family: var(--font-mono);
+}
+
+.chart-fill {
+    grid-row: 2;
+    width: 100%;
+    max-width: 36px;
+    align-self: end;
+    background: linear-gradient(180deg, #ffffff 0%, #52525b 100%);
+    border-radius: 4px 4px 0 0;
+    min-height: 4px;
+    transition: height .3s;
+}
+
+.chart-bar:hover .chart-fill {
+    background: #fff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.chart-label {
+    grid-row: 3;
+    font-size: 12px;
+    color: var(--mute);
+    font-weight: 500;
+}
+
+/* ---------- 11. Alert rows ---------- */
+.alert-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: var(--radius);
+    background: var(--bg);
+    border: 1px solid var(--line-2);
+    margin-bottom: 8px;
+}
+
+.alert-row.danger {
+    border-color: var(--ink);
+}
+
+.alert-row .alert-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.alert-row .alert-info b {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: var(--ink);
+}
+
+.alert-row .alert-info small {
+    color: var(--mute);
+    font-size: 13px;
+}
+
+/* ---------- 12. Toast & Modal ---------- */
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 32px;
+    transform: translate(-50%, 20px);
+    background: var(--ink);
+    color: var(--bg);
+    padding: 12px 24px;
+    border-radius: 99px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    pointer-events: none;
+    transition: all .3s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 100;
+    max-width: 90vw;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius-lg);
+    background: var(--surf);
+    color: var(--ink);
+    width: min(600px, 92vw);
+    max-height: 88vh;
+    box-shadow: var(--shadow-lg);
+}
+
+.modal::backdrop {
+    background: rgba(0, 0, 0, .8);
+    backdrop-filter: blur(4px);
+}
+
+.modal-body {
+    padding: 32px;
+    max-height: 88vh;
+    overflow-y: auto;
+}
+
+.modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--surf-2);
+    color: var(--ink);
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .2s;
+}
+
+.modal-close:hover {
+    background: var(--line-2);
+}
+
+/* ---------- 13. Misc & Typography ---------- */
+.empty {
+    padding: 32px;
+    text-align: center;
+    color: var(--mute);
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.row>input,
+.row>select {
+    max-width: 280px;
+}
+
+.spacer {
+    flex: 1;
+}
+
+.sep {
+    height: 1px;
+    background: var(--line);
+    margin: 20px 0;
+}
+
+.invoice-head {
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px dashed var(--line-2);
+}
+
+.invoice-head h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+    color: var(--ink);
+}
+
+.invoice-head small {
+    color: var(--mute);
+    font-size: 13px;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 14px;
+    padding: 8px 0;
+    color: var(--ink-2);
+}
+
+.total-row b {
+    font-size: 16px;
+    font-family: var(--font-mono);
+    color: var(--ink);
+}
+
+.total-row.grand {
+    border-top: 1px solid var(--line-2);
+    margin-top: 8px;
+    padding-top: 16px;
+    color: var(--ink);
+}
+
+.total-row.grand b {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+/* ---------- 14. Responsive ---------- */
+@media (max-width: 900px) {
+
+    .grid-2,
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 800px) {
+    .app-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .app-nav {
+        position: static;
+        height: auto;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .app-nav .brand {
+        display: none;
+    }
+
+    .app-nav .nav-item {
+        flex: 0 0 auto;
+        padding: 8px 16px;
+    }
+
+    .app-nav .nav-user {
+        flex: 0 0 auto;
+        margin-top: 0;
+        margin-left: auto;
+        padding-top: 0;
+        padding-left: 12px;
+        border-top: 0;
+        border-left: 1px solid var(--line);
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .app-nav .nav-user .who {
+        display: none;
+    }
+
+    .app-main {
+        padding: 24px 16px 60px;
+    }
+}
+
+/* ---------- 15. Print (Invoice) ---------- */
+@media print {
+    body {
+        background: #fff;
+        color: #000;
+    }
+
+    body>*:not(dialog[open]) {
+        display: none !important;
+    }
+
+    dialog[open] {
+        position: static !important;
+        transform: none !important;
+        width: auto !important;
+        border: none !important;
+        box-shadow: none !important;
+        background: #fff !important;
+        color: #000 !important;
+    }
+
+    dialog[open]::backdrop {
+        display: none !important;
+    }
+
+    dialog[open] .modal-close {
+        display: none !important;
+    }
+
+    .noprint,
+    .btn {
+        display: none !important;
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    th,
+    td {
+        padding: 8px !important;
+        border-bottom: 1px solid #ccc !important;
+    }
+
+    th {
+        background: #eee !important;
+        color: #000 !important;
+    }
+}
