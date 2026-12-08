@@ -10,25 +10,6 @@
 
 **StockLedger** was built as a **Community Project** for the III Semester B.E. in Computer Science and Engineering at **Government Engineering College, Chamarajanagara**.
 
----
-
-## 📑 Table of Contents
-
-- [About the Project](#-about-the-project)
-- [Features](#-features)
-- [Tech Stack](#️-tech-stack)
-- [Prerequisites](#-prerequisites)
-- [How to Run Locally](#-how-to-run-locally)
-- [Demo Accounts](#-demo-accounts)
-- [Project Structure](#-project-structure)
-- [How to Use](#-how-to-use)
-- [Live Demo (Tunnel)](#-live-demo-tunnel)
-- [Troubleshooting](#-troubleshooting)
-- [Contributing](#-contributing)
-- [Acknowledgements](#-acknowledgements)
-
----
-
 ## 📖 About the Project
 
 Small shops usually track stock in paper registers or spreadsheets, which makes it hard to know what's running low, what's about to expire, or how much profit was made today.
